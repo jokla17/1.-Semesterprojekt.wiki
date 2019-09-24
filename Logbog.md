@@ -12,3 +12,16 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 - Teamrolleanalyse (belbin) udarbejdet og gennemgået ifht styrker og svagheder
 - Der er ikke aftalt noget møde fredag d. 20/9 da vi ikke har noget der er relevant at gennemgå dér.
 - Oprettet dagsorden til næste uges møde
+
+[Logbog Entry # 3 - 24/09-2019]
+- Alle kommet på github og tilføjet til repository
+- Vejledermøde
+- Rettet gruppekontrakt og vejlederkontrakt til, efter forespørgsel fra vejleder
+- Gruppekontrakt og vejlederkontrakt sendt til vejleder.
+- Personlige styrker og svagheder
+- Forventningsafstemning og rammesætning for tilgang til projektet
+- Snakket om og udvalgt et verdensmål at arbejde med (Ansvarligt forbrug og produktionsformer blev valgt)
+- Foretaget problemvalg ud fra det verdensmål vi valgte
+   - Vi valgte primært at arbejde med give folk viden og information omkring madspild.
+- Udformet flow-diagram over problemanalysefasen
+- Lavet belbin-analyse og andre projektopstarts-opgaver fra dette og sidste møde klar i rapportformat.
