@@ -23,5 +23,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 - Snakket om og udvalgt et verdensmål at arbejde med (Ansvarligt forbrug og produktionsformer blev valgt)
 - Foretaget problemvalg ud fra det verdensmål vi valgte
    - Vi valgte primært at arbejde med give folk viden og information omkring madspild.
-- Udformet flow-diagram over problemanalysefasen
+- Udformet flow-diagram over vores problemanalysefase
+- Udformet flow-diagram over vores opstartsfase
 - Lavet belbin-analyse og andre projektopstarts-opgaver fra dette og sidste møde klar i rapportformat.
+- Lavet dagsorden til næste møde
