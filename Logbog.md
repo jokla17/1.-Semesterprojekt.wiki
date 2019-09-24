@@ -26,4 +26,4 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 - Udformet flow-diagram over vores problemanalysefase
 - Udformet flow-diagram over vores opstartsfase
 - Lavet belbin-analyse og andre projektopstarts-opgaver fra dette og sidste møde klar i rapportformat.
-- Lavet dagsorden til næste møde
+- Lavet dagsorden til næste møde som foregår tirsdag d. 01/10-2019 fra 08:30
