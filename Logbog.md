@@ -30,7 +30,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 
 [Logbog Entry # 4 - 10/01-2019]
 - Vejledermøde
-- "Referat af Vejledermøde" siden på GitHub opdateret med dagens referat af vejledermødet
+- "Referater af Vejledermøde"-siden på GitHub opdateret med dagens referat af vejledermødet
 - Problemformulering er udarbejdet og er bestemt til at være: 
 "Hvordan kan man globalt reducere affaldsmængden, fra den typiske forbruger, ved at formidle den rette information, omkring selve problemet, konsekvenserne, samt løsninger,  videre til forbrugerne, ved hjælp af world of zuul?"
 - Poster er færdig og ligger på google drevet
