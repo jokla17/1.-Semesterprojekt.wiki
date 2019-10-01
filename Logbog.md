@@ -31,11 +31,16 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 [Logbog Entry # 4 - 10/01-2019]
 - Vejledermøde
 - "Referater af Vejledermøde"-siden på GitHub opdateret med dagens referat af vejledermødet
+https://github.com/jokla17/1.-Semesterprojekt/wiki/Vejlederm%C3%B8de-Referater
 - Problemformulering er udarbejdet og er bestemt til at være: 
 "Hvordan kan man globalt reducere affaldsmængden, fra den typiske forbruger, ved at formidle den rette information, omkring selve problemet, konsekvenserne, samt løsninger,  videre til forbrugerne, ved hjælp af world of zuul?"
 - Poster er færdig og ligger på google drevet
+https://drive.google.com/drive/folders/1SO9pwYxKGtfySQ1PicsPgyOT6jP5zEfe
 - World of Zuul er blevet gjort funktionelt og filerne er tilføjet til repository
+https://github.com/jokla17/1.-Semesterprojekt
 - World of Zuul er gennemgået på gruppen så alle har en grundlæggende forståelse for hvordan spillet virker
 - Skelet til rapporten er oprettet og ligger på google drevet
+https://docs.google.com/document/d/1VqvaZJzWKrhm462y8o8tNpdLbwIQf_8AXQNF7Ay4mYM/edit
 - Dokument til problemanalysefasen er færdig og ligger på google drevet.
+https://docs.google.com/document/d/18GqW4pZGonL8AeIldE95BZuxdDT4DrF2bntkTxO569U/edit
 - Problemanalysefasen er overstået
