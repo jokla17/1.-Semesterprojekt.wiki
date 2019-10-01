@@ -27,3 +27,15 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 - Udformet flow-diagram over vores opstartsfase
 - Lavet belbin-analyse og andre projektopstarts-opgaver fra dette og sidste møde klar i rapportformat.
 - Lavet dagsorden til næste møde som foregår tirsdag d. 01/10-2019 fra 08:30
+
+[Logbog Entry # 4 - 10/01-2019]
+- Vejledermøde
+- "Referat af Vejledermøde" siden på GitHub opdateret med dagens referat af vejledermødet
+- Problemformulering er udarbejdet og er bestemt til at være: 
+"Hvordan kan man globalt reducere affaldsmængden, fra den typiske forbruger, ved at formidle den rette information, omkring selve problemet, konsekvenserne, samt løsninger,  videre til forbrugerne, ved hjælp af world of zuul?"
+- Poster er færdig og ligger på google drevet
+- World of Zuul er blevet gjort funktionelt og filerne er tilføjet til repository
+- World of Zuul er gennemgået på gruppen så alle har en grundlæggende forståelse for hvordan spillet virker
+- Skelet til rapporten er oprettet og ligger på google drevet
+- Dokument til problemanalysefasen er færdig og ligger på google drevet.
+- Problemanalysefasen er overstået
