@@ -67,7 +67,9 @@ Til sidst skriver man et abstract på engelsk (opsummering af hele rapporten).
 
 * Metode er at vi har nogle faser og vi skal lave analyse, design og implementering I de faser. 
 
-----------------------------------------------------------------------------------------------------------
+
+***
+
 
 **# Referat af vejledermøde 24/09-2019**
 
