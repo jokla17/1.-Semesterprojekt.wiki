@@ -1,5 +1,13 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog Entry # 5 - 02/10-2019]
+- Der er modtaget feedback på gruppearbejde, fra henrik via mail. Der er uddelt ekstra opgaver til gruppemedlemmer for at finjustere analysefase dokumenterne, samt gruppens poster;
+
+* Saiuan vil finjustere problemformuleringen
+* Daniel vil få rettet poster Layout, samt tekst, så snart problemformuleringen er finjusteret.
+
+* * * Gruppen vil mødes fredag d. 04/10-2019, for at printe poster ud.* * *  
+
 [Logbog Entry # 4 - 01/10-2019]
 - Vejledermøde
 - "Referater af Vejledermøde"-siden på GitHub opdateret med dagens referat af vejledermødet
