@@ -16,6 +16,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 * * Hvis spilleren svarer forkert, får spilleren af vide hvorfor deres svar er forkert og så får de mulighed for at besvare spørgsmålet igen
 - For at få dette implementeret skal quizzen udarbejdes i tekst-format på forhånd, med kildehenvisninger til hvorfor bestemte svar er mere korrekte end andre
 - Ovenstående arbejde påbegyndes til næste møde på datoen som står skrevet ovenfor
+- Vi er opmærksomme på at projektet har nogle specifikke krav til hvad spillet skal indeholde og det finder vi en måde at implementere på til næste møde.
 
 [-------------------------------------------------------------------------------------------------------------]
 
