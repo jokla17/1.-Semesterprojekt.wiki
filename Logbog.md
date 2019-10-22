@@ -1,5 +1,12 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog Entry # 6 - 22/10-2019]
+- Alle fra gruppen er nu godt med på hvordan World of Zuul kodebasen fungerer
+- Alle fra gruppen har prøvet at tilføje funktionalitet til koden i form af nye rum og et "player"-objekt som har et navn
+- Player-class er implementeret i koden så spilleren nu har mulighed for at indtaste et navn når spillet startes og dette navn bliver printet i velkomsten og når spillet afsluttes
+- Alle fra gruppen er med på hvordan man bruger GitHub til at arbejde fælles om en kodebase
+- Gruppen har aftalt at mødes til et ekstra møde, udover i dag, på torsdag d. 24/10-2019 kl 10 for at arbejde og for bl.a at få indarbejdet så meget som muligt af spillets grundlæggende funktionalitet som også blev defineret i dag. Se mere herom i referatet fra dagens møde
+[-------------------------------------------------------------------------------------------------------------]
 [Logbog Entry # 5 - 02/10-2019]
 - Der er modtaget feedback på gruppearbejde, fra henrik via mail. Der er uddelt ekstra opgaver til gruppemedlemmer for at finjustere analysefase dokumenterne, samt gruppens poster;
 
@@ -7,6 +14,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 * Daniel vil få rettet poster Layout, samt tekst, så snart problemformuleringen er finjusteret.
 
 * * * Gruppen vil mødes fredag d. 04/10-2019, for at printe poster ud.* * *  
+[-------------------------------------------------------------------------------------------------------------]
 
 [Logbog Entry # 4 - 01/10-2019]
 - Vejledermøde
