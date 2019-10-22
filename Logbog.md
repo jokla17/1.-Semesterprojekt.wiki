@@ -5,7 +5,17 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 - Alle fra gruppen har prøvet at tilføje funktionalitet til koden i form af nye rum og et "player"-objekt som har et navn
 - Player-class er implementeret i koden så spilleren nu har mulighed for at indtaste et navn når spillet startes og dette navn bliver printet i velkomsten og når spillet afsluttes
 - Alle fra gruppen er med på hvordan man bruger GitHub til at arbejde fælles om en kodebase
-- Gruppen har aftalt at mødes til et ekstra møde, udover i dag, på torsdag d. 24/10-2019 kl 10 for at arbejde og for bl.a at få indarbejdet så meget som muligt af spillets grundlæggende funktionalitet som også blev defineret i dag. Se mere herom i referatet fra dagens møde
+- Gruppen har aftalt at mødes til et ekstra møde, udover i dag, på torsdag d. 24/10-2019 kl 10 for at arbejde og for bl.a at få indarbejdet så meget som muligt af spillets grundlæggende funktionalitet som også blev defineret i dag og som er beskrevet herunder.
+- Det er i dag blevet besluttet at spillet grundlæggende skal kunne følgende:
+* * Hvert rum i spillet har en quiz som skal løses og et emne som quizzen handler om. Denne quiz har flere spørgsmål og hvert spørgsmål har ét rigtigt svar og flere forkerte svar hvoraf spilleren skal vælge det svar de mener er rigtigt.
+* * Spillet er gennemført når quizzerne i alle rum er gennemført
+* * Alle rum er frit tilgængelige fra start, altså der er ingen decideret rækkefølge i hvilke rum der skal gennemføres først
+* * Spillet skal kunne huske om quizzen i det pågældende rum er gennemført eller ej og spilleren skal informeres herom hver gang spilleren går ind i et nyt rum
+* * Spillet skal have en status kommando som kan vise hvilke rum man har færdiggjort og hvilke rum man ikke har færdiggjort
+* * Quizzen skal være informativ i den forstand at spilleren altid vil lære noget, uanset om svaret er rigtigt eller forkert
+* * Hvis spilleren svarer forkert, får spilleren af vide hvorfor deres svar er forkert og så får de mulighed for at besvare spørgsmålet igen
+- For at få dette implementeret skal quizzen udarbejdes i tekst-format på forhånd, med kildehenvisninger til hvorfor bestemte svar er mere korrekte end andre
+- Ovenstående arbejde påbegyndes til næste møde på datoen som står skrevet ovenfor
 
 [-------------------------------------------------------------------------------------------------------------]
 
