@@ -1,5 +1,15 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog Entry # 7 - 24/10-2019]
+- Gruppen har diskuteret implementering af kravene for projektet
+- Gruppen har udarbejdet specifikation af hvordan kravene skal implementeres i spillet
+- Layout samt "emne" af rummene til spillet er fundet og implementeret
+- Scenarier til quizzerne er udarbejdet
+- Item-system er implementeret i spillet så items kan laves og placeres i rum og spilleren kan nu få printet en liste over de items som er i det pågældende rum
+- Ændringer comittet til GitHub
+
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog Entry # 6 - 22/10-2019]
 - Alle fra gruppen er nu godt med på hvordan World of Zuul kodebasen fungerer
 - Alle fra gruppen har prøvet at tilføje funktionalitet til koden i form af nye rum og et "player"-objekt som har et navn
