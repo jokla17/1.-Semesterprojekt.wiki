@@ -19,6 +19,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 * * Spillets System.out.println(), såsom room descriptions, help' og velkomsten skal opdateres så det afspejler spillets nuværende funktionalitet.
 
 - Fremmøde: Alle fremmødt
+
 [-------------------------------------------------------------------------------------------------------------]
 
 [Logbog Entry #8 - 29/10-2019]
