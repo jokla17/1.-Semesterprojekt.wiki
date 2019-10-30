@@ -1,5 +1,24 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog Entry #8 - 29/10-2019]
+- Vejledermøde:
+* *Items skal implementeres på en måde hvor noget adgang er blokeret indtil bestemte items er samlet op
+* *Appendix med procesafsnit skal være i den endelige rapport
+* *Der skal generelt ikke være kode i rapporten, men hvis man synes man har gjort noget rigtig smart, kan man lave et lille udklip af det og skrive en kort forklarende tekst
+* *Rapporten skal ikke være noget bestemt antal sider, bare sørg for at det som står der er relevant.
+* *Man må gerne gentage sig selv i rapporten hvis det er noget der er super vigtigt
+* *Det er bedst at have et udkast til rapporten klar tidligt
+* *I logbøgerne skal fremmøde stå noteret
+* *Gruppen skal huske at sørge for at alle har mulighed for at være aktivt deltagende til programmeringsdelen også selvom de rent fagligt er bagud
+
+- Spillet er nu udviklet til et punkt hvor items kan samles op fra rummene. Når items bliver samlet op, forsvinder de fra rummet og bliver i stedet for flyttet til spillerens inventory.
+- Spilleren har fået to nye kommandoer. "Take" og "Inventory", som henholdsvis samler items op og printer alle elementer som ligger i spilleren inventory til skærmen
+- I morgen d. 30/10-2019 kl 10:00 mødes gruppen igen og fortsætter med at programmere spillets quiz-system.
+
+- Fremmøde : alle fremmødt
+
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog Entry # 7 - 24/10-2019]
 - Gruppen har diskuteret implementering af kravene for projektet
 - Gruppen har udarbejdet specifikation af hvordan kravene skal implementeres i spillet
