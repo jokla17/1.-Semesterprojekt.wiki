@@ -1,5 +1,26 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #9 - 30/10-2019]
+- Spillet har nu en funktionalitet som gør brugeren i stand til at starte en quiz og gennemføre den.
+- I quizzen giver hvert korrekt svar spilleren 1 ekstra point.
+- Spilleren kan skrive "points" for at se hvor mange point de har.
+- Points skal i sidste ende bruges til at give en samlet karakter for hvordan spilleren har klaret sig.
+- Når quizzen er gennemført, kan quizzen ikke tages igen og der dropper en 'key' som spilleren kan samle op.
+- Denne key, skal bruges til at låse op for det næste rum som spilleren skal til (indføres senere).
+- Det blev af flertallet i gruppen besluttet at hver nøgle kun kan låse et specifikt rum op, for bedre at kunne styre spillets fremgang og for at gøre det nemmere for spilleren at overskue hvad næste skridt i spillet er.
+
+- Nuværende to-do liste:
+* * De reelle quizzer som gruppen har udarbejdet skal implementeres i spillet så quizzerne giver mening. 
+* * Quizzerne som gruppen har udarbejdet skal udvides så alle spørgsmålene indeholder et respons for både forkert og korrekt svar, således at brugeren lærer noget nyt om reduktion af affaldsproduktion uanset hvad.
+* * Funktionalitet til at rum er aflåst indtil korresponderende nøgle er brugt skal implementeres.
+* * Items, som kan samles op, skal have et formål.
+* * Spillet skal have en slutning.
+* * Slutningen skal kunne give en opsummering på spillerens performance som en karakter baseret på spillerens point.
+* * Spillets System.out.println(), såsom room descriptions, help' og velkomsten skal opdateres så det afspejler spillets nuværende funktionalitet.
+
+- Fremmøde: Alle fremmødt
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog Entry #8 - 29/10-2019]
 - Vejledermøde:
 * * Items skal implementeres på en måde hvor noget adgang er blokeret indtil bestemte items er samlet op
