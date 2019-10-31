@@ -17,6 +17,7 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 * * Spillet skal have en slutning.
 * * Slutningen skal kunne give en opsummering på spillerens performance som en karakter baseret på spillerens point.
 * * Spillets System.out.println(), såsom room descriptions, help' og velkomsten skal opdateres så det afspejler spillets nuværende funktionalitet.
+* * printItems() skal opdateres så den ikke længere bare printer et tomt feldt når der ikke er nogle items, men derimod printer til brugeren at der ikke eksisterer nogle items
 
 - Fremmøde: Alle fremmødt
 
