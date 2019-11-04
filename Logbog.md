@@ -16,8 +16,11 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 * * Items, som kan samles op, skal have et formål.
 * * Spillet skal have en slutning.
 * * Slutningen skal kunne give en opsummering på spillerens performance som en karakter baseret på spillerens point.
-* * Spillets System.out.println(), såsom room descriptions, help' og velkomsten skal opdateres så det afspejler spillets nuværende funktionalitet.
+* * Spillets System.out.println() metoder, såsom room descriptions, help' og velkomsten skal opdateres så det afspejler spillets nuværende funktionalitet og stadie.
 * * printItems() skal opdateres så den ikke længere bare printer et tomt feldt når der ikke er nogle items, men derimod printer til brugeren at der ikke eksisterer nogle items
+* * Spillet skal ignorere store og små bogstaver (toUpperCase() ell. toLowerCase() implementeres)
+* * Skelet til rapport skal udformes og udfyldes så meget som muligt
+
 
 - Fremmøde: Alle fremmødt
 
