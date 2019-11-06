@@ -1,5 +1,15 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #10 - 05/11-2019]
+- Spillet har nu fået implementeret alle items som skal være i spillet
+- Items har fået et formål. Formålet er læring - hvert item skal give et point og en lille bid information som brugeren kan lære noget af
+- Alle quizzerne skulle være færdiggjort så de er klar til at blive implementeret
+- Daniel og Victor implementerer quizzerne i spillet næste gang - det er også aftalt med dem at de skal have downloadet spillet og koblet det op med GitHub til næste gang vi mødes så de kan arbejde i den nuværende version af spillet
+- Rapporten er startet op - alt op til indledningsafsnittet er færdig og indledningsafsnittet er næsten færdigt.
+- Gruppen aftalte at snakkes ved enten i dag d.05/11 eller i morgen d.06/11 for at afklare om der skal være ekstra møde i denne uge
+
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog entry #9 - 30/10-2019]
 - Spillet har nu en funktionalitet som gør brugeren i stand til at starte en quiz og gennemføre den.
 - I quizzen giver hvert korrekt svar spilleren 1 ekstra point.
