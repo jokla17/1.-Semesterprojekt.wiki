@@ -1,5 +1,16 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #11 - 06/11-2019]
+- Gruppen har i dag aftalt at alle gruppemedlemmer fortsætter hjemmefra med det samme arbejde som de var i gang med i går. Opgaver og gruppemedlemmer fra i går er som følger:
+* * Daniel og Victor: Fortsætter med at få implementeret quizzerne i spillet
+* * Mustafa og Arem: Fortsætter med at få implementeret den funktionalitet som gør rummene i stand til at være låst af indtil en pågældende quiz er gennemført - og en nøgle som dropper efter quizzen bruges til at låse rummet op
+* * Saiuan og Jonas: Fortsætter med at skrive rapport om så meget som muligt
+- Aftalen lyder på at alle som minimum bliver færdige med deres tildelte opgaver inden på søndag d.10/11 kl 20, således at vi har tid til at få rettet småting igennem i næste uge og for at vi har noget at sende til vejleder som vi kan gennemgå og få feedback på inden vi afleverer første iteration
+- Aftalen lyder også på at hvis man bliver færdig med sit tildelte arbejde hurtigere end forventet, så siger man lige til så man enten kan hjælpe nogle af de andre der endnu ikke er færdige
+- Det noteres ned på søndag om alle er blevet færdige med deres tildelte ansvarsområder
+
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog entry #10 - 05/11-2019]
 - Spillet har nu fået implementeret alle items som skal være i spillet
 - Items har fået et formål. Formålet er læring - hvert item skal give et point og en lille bid information som brugeren kan lære noget af
