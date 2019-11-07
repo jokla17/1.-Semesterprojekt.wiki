@@ -1,5 +1,11 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #12 - 07/11-2019]
+- Det lader til at folk der har macbooks har problemer med at få GitHub til at virke sammen med NetBeans. Mere specifikt har Daniel ikke kunnet få sit til at virke endnu, og Victor forsøger fortsat at få sit til at virke. 
+- Hvis ovenstående ender med, at ingen af dem kan få GitHub til at virke, vil Daniel og Victor få tildelt andre arbejdsopgaver, imens nogle andre fra gruppen overtager den del af programmeringen som Daniel og Victor ellers stod for.
+
+[-------------------------------------------------------------------------------------------------------------]
+
 [Logbog entry #11 - 06/11-2019]
 - Gruppen har i dag aftalt at alle gruppemedlemmer fortsætter hjemmefra med det samme arbejde som de var i gang med i går. Opgaver og gruppemedlemmer fra i går er som følger:
 * * Daniel og Victor: Fortsætter med at få implementeret quizzerne i spillet
