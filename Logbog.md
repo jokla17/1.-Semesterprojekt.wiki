@@ -1,5 +1,22 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #13 - 19/11-2019]
+
+Fraværende: Jonas (Sygdom), Daniel (Sygdom).
+
+-Der er holdt vejledermøde med Henrik. Vi har fået feedback på vores rapport. Der skal fokuseres meget mere på rapportens kvalitet. Der er blevet givet lektier for, som hvert gruppemedlem skal have klar til næste gruppemøde, som er d. 21/11-2019.
+
+-Her er lektierne:
+
+* * Jonas + Arem: Skal skrive omkring implementering af koden, som et afsnit til rapporten.
+* * Saiuan: Skal renskrive analyse afsnittet, og have rettet procesafsnittet. Kigger også på Belbin.
+* * Victor: Skal skrive et afsnit i rapporten, omkring scenarier, deres relevans, og hvorfor de er valgt.
+* * Mustafa: CSR afsnit, der beskriver produkt kravene.
+* * Daniel: Ingen lektier foreløbigt.
+
+**Næste gruppemøde er d. 21/11-2019.**
+
+
 [Logbog entry #12 - 07/11-2019]
 - Det lader til at folk der har macbooks har problemer med at få GitHub til at virke sammen med NetBeans. Mere specifikt har Daniel ikke kunnet få sit til at virke endnu, og Victor forsøger fortsat at få sit til at virke. 
 - Hvis ovenstående ender med, at ingen af dem kan få GitHub til at virke, vil Daniel og Victor få tildelt andre arbejdsopgaver, imens nogle andre fra gruppen overtager den del af programmeringen som Daniel og Victor ellers stod for.
