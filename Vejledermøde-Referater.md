@@ -1,4 +1,31 @@
 **# Referat af vejledermøde 01/10-2019**
+
+Vi har fået feedback på rapport, dog ingen feedback på kode, da Henrik ikke havde nogen kommentarer til vores spil.
+
+Vi skal sørge for:
+
+-Tjekke Sprogbrug i rapporten. Skriv rapporten til en som ikke har noget vidensgrundlag.
+
+-Anvend ikke vi sprog. Sørg for at skrive rapporten i et formelt sprog.
+
+Figurer er til billeder. og tabeller er til skemaer og “tabeller”
+
+Tabeller og figurer skal være så selvforklarende som muligt, de skal kunne få læseren til at forstå hvad vi mener, uden at kunne læse teksten bag.
+
+Prøv at skrive på en mere positiv måde. Vi har valgt disse delmål, og endte også med at berøre andre emner.
+
+Prøv at sælge projektet, ved at informere om problemet først.
+
+Det er ikke størrelsen, det er gørelsen med rapport. Rapport tæller 95%, og kode tæller 5%. Rapporten skal have en god kvalitet. Sideantallet skal vi ikke fokusere på.
+
+Vi skal lære at bruge Henrik meget mere. Det vil sige at vi kan sende ham mails, så vi kan få feedback mellem gruppemøder.
+
+Belbin afsnit skal rettes. Indsæt evt. et diagram der viser Rollefordelingen mere tydeligt. 
+
+Seperat indholdsfortegnelse, til bilag/figurer/tabeller.
+
+
+**# Referat af vejledermøde 01/10-2019**
 * Verdensmålene har allerede opstillet problemstillinger - skal vi også selv komme med statements om hvorfor det er en problemstilling?
 	- Det at FN har opstillet det betyder at det er et problem. I forhold til det de har skrevet kan vi argumentere for hvorfor noget er et problem.
 
