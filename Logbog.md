@@ -1,5 +1,19 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #15 - 03/12-2019]
+Fraværende: Arem (sygdom), Jonas (sygdom)
+
+-Der har til vejledermøde blevet kigget på GUI. Henrik har givet os FIF, til hvordan vi skal bygge det op. Der arbejdes stadigt på livet løs, på at få implementeret vores GUI.
+
+-Opstartsfase afsnittet er skrevet færdigt. Tidsplan bliver lavet til næste gang af Mustafa.
+Analyse afsnit og metode afsnit bliver skrevet færdigt af saiuan.
+
+[Logbog entry #14 - 26/11-2019]
+
+Fraværende: Saiuan(sygdom), Daniel(droppet ud).
+
+-Der er kommet officiel udmelding fra Daniel, om at han dropper ud af studiet. Der er til gruppemøde blevet lavet, Design af GUI. Næste skridt er at få det implementeret.
+
 [Logbog entry #13 - 19/11-2019]
 
 Fraværende: Jonas (Sygdom), Daniel (Sygdom).
