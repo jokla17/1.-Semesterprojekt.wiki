@@ -1,3 +1,27 @@
+**# Referat af vejledermøde 10/12-2019**
+
+Vi har gennemgået GUI, til vores spil, samt underliggende kode. Henrik nævner at der er for mange "if statements", til hans smag. Vi nævner at der er stavefejl, og at selve teksten i selve spillets GUI (Quiz spørgsmål, grammatiske fejl, stavefejl), skal rettes til.
+
+Henrik nævner at "text area" er for stort, han foreslår at det måske kunne være omvendt? 
+
+Henrik nævner at der helst ikke skal bruges mere tid på på at lave GUI.
+
+Henrik forventer at vi til eksamen, alle har styr på alle elementer i projektet.
+
+Henrik nævner, at hvert afsnit i rapporten, skal have en mini indledning, evt. mini konklusion, hvis det ses nødvendigt.
+
+Henrik nævner, at der skal være et resultat afsnit, som IKKE skal indeholde en Unit test, men det skal være et afsnit der
+fortæller hvorvidt, vores produkt har løst vores problemformulering. 
+
+Belbin afsnit, skal inkluderes i et introduktions afsnit, hvor vi præsenterer teamet, og deres belbin roller.
+
+Rapporten skal skrives så den kan forstås af folk med software teknisk baggrund. Termer fra pensum, skal ikke forklares, men termer og baggrundsviden omkring emnet som er "affaldssortering", skal forklares, hvis det ikke er intuitivt.
+
+Henrik nævner at den måde vi skriver rapport, ikke er optimal. Han har brug for noget, han kan give feedback på. Han fortæller at til næste semester vil det være en fordel at samle alt i et dokument fra starten af.
+
+Henrik fortæller at vi har travlt, og at GUI, ikke skal være fokus mere. Vi skal sørge for at have et møde hver dag, ikke nødvendigvis et fysisk møde. 
+Han fortæller at vi er langt fra mål, og at vi skal arbejde på det hver dag, for at kunne få et resultat, der er tilfredsstillende.
+
 **# Referat af vejledermøde 01/10-2019**
 
 Vi har fået feedback på rapport, dog ingen feedback på kode, da Henrik ikke havde nogen kommentarer til vores spil.
