@@ -22,7 +22,7 @@ Henrik nævner at den måde vi skriver rapport, ikke er optimal. Han har brug fo
 Henrik fortæller at vi har travlt, og at GUI, ikke skal være fokus mere. Vi skal sørge for at have et møde hver dag, ikke nødvendigvis et fysisk møde. 
 Han fortæller at vi er langt fra mål, og at vi skal arbejde på det hver dag, for at kunne få et resultat, der er tilfredsstillende.
 
-**# Referat af vejledermøde 01/10-2019**
+**# Referat af vejledermøde 19/11-2019**
 
 Vi har fået feedback på rapport, dog ingen feedback på kode, da Henrik ikke havde nogen kommentarer til vores spil.
 
