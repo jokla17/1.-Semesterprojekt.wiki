@@ -1,5 +1,12 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
+[Logbog entry #16 - 13/12-2019]
+Fraværende: Ingen
+
+Der er blevet holdt status omkring projektet og rapporten. Der er blevet stillet nye opgaver for til hvert gruppemedlem. Det forventes at alt tekst til rapporten er færdig inden tirsdag, d. 17. december. Derefter vil der blive fokuseret på at rette rapporten, så den kan afleveres, fredag. 
+
+TrashWorld, kode, med tilhørende GUI, er blevet afleveret på blackboard. Rapport er det eneste der mangler.
+
 [Logbog entry #15 - 03/12-2019]
 Fraværende: Arem (sygdom), Jonas (sygdom)
 
