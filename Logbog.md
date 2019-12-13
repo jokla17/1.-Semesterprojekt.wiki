@@ -3,9 +3,23 @@ Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwar
 [Logbog entry #16 - 13/12-2019]
 Fraværende: Ingen
 
-Der er blevet holdt status omkring projektet og rapporten. Der er blevet stillet nye opgaver for til hvert gruppemedlem. Det forventes at alt tekst til rapporten er færdig inden tirsdag, d. 17. december. Derefter vil der blive fokuseret på at rette rapporten, så den kan afleveres, fredag. 
+Der er blevet holdt status omkring projektet og rapporten. Der er blevet snakket om hvordan rapporten skal sættes op, og hvordan der bedst muligt kommer en rød tråd gennem hele rapporten. Der er blevet stillet nye opgaver for til hvert gruppemedlem. Det forventes at alt tekst til rapporten er færdig inden tirsdag, d. 17. december. Derefter vil der blive fokuseret på at rette rapporten, så den kan afleveres, fredag. 
 
 TrashWorld, kode, med tilhørende GUI, er blevet afleveret på blackboard. Rapport er det eneste der mangler.
+
+[Logbog entry #17 - 12/12-2019]
+
+Mødet i dag blev holdt på discord.
+
+Der er blevet lavet status rapport på hvad der mangler at blive skrevet i rapporten, og der er derudover også kommet feedback tilbage fra Henrik, på vores udkast til rapport, vi sendte ham, ved sidste gruppemøde. Der bliver nævnt at vi skal sørge for at få layout og rød tråd på plads, og derefter sende noget mere fyldestgørende, så han kan give bedre feedback. Hans feedback er blevet noteret, og vil blive arbejdet på løbende sammen med de andre ting som skrives til rapporten. Til sidst blev der givet nye lektier til folk, som skulle laves til næste gruppemøde, som er et fysisk møde på SDU. Der er blevet bedt om at læse kapitel 12 i bogen "projekter og rapporter", for at have styr på hvordan en rapport skal struktureres.
+
+[Logbog entry #16 - 11/12-2019]
+
+Mødet i dag var aftalt at skulle være over discord. Folk har sammen siddet i fælles chat, og arbejdet med at få skrevet rapport færdig. Der blev status rapport, og til sidst blev der aftalt hvad der skulle laves som lektier. Det var derudover aftalt at næste gruppemøde, som er næste dag, torsdag d. 12/12, også skulle være over discord. 
+
+[Logbog entry #16 - 10/12-2019]
+
+Gruppemøde tirsdag. Gruppen havde vejledermøde med Henrik, hvor vi fortalte om status, og omkring problematikker med at kunne få folk i omdrejninger. Det blev aftalt at siden gruppen er bagud, må vi holde gruppemøde mandag til fredag. tirsdage og fredage på SDU lokationen, og mandag, onsdag, torsdag, over discord.
 
 [Logbog entry #15 - 03/12-2019]
 Fraværende: Arem (sygdom), Jonas (sygdom)
