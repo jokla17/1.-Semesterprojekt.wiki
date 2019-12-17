@@ -1,6 +1,15 @@
 Velkommen til logbogen der knytter sig til gruppe 10's semesterprojekt i softwareudvikling. |
 --------------------------------------------------------------------------------------------|
-[Logbog entry #16 - 13/12-2019]
+[Logbog entry #19 - 13/12-2019]
+Fraværende: Ingen
+
+Der er blevet holdt fysisk gruppemøde på SDU. Der var også sidste vejleder møde ind aflevering af rapport, torsdag d. 19/12. 
+
+Gruppen har færdiggjort alt tekst der skal skrives til rapport, og planen er nu at rette rapporten, i morgen, onsdag d. 18/12, til gruppemøde, på discord. 
+
+Rapporten forventes klar til aflevering senest onsdag aften. 
+
+[Logbog entry #18 - 13/12-2019]
 Fraværende: Ingen
 
 Der er blevet holdt status omkring projektet og rapporten. Der er blevet snakket om hvordan rapporten skal sættes op, og hvordan der bedst muligt kommer en rød tråd gennem hele rapporten. Der er blevet stillet nye opgaver for til hvert gruppemedlem. Det forventes at alt tekst til rapporten er færdig inden tirsdag, d. 17. december. Derefter vil der blive fokuseret på at rette rapporten, så den kan afleveres, fredag. 
