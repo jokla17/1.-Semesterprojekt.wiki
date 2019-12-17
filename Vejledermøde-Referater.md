@@ -1,5 +1,18 @@
 **# Referat af vejledermøde 10/12-2019**
 
+Der gentages for meget omkring analyse. Prøv at se om nogle ting i analyse afsnit kan rykkes i indledning. Vi skal rykke selve "valg af delmål", i procesrapport. Related work, skal rykkes i related work. "Der bidrages ikke med yderligere analyse af disse problemer, men vi bidrager med yderligere analyse, til at forsøge, at løse problemformulering.
+
+Scenarier: research lavet omkring typiske forbrugere, og scenarie design, skal ligge i problemanalyse afsnit.
+Tidsplan, skal inkluderes, i sin helhed, i bilag.
+
+Undgå fyld ord, undgå at inddrage personlige holdninger. Især i analyse afsnit. Sæt gerne referering til andre.
+Fokuser ikke mere på belbin.
+
+Vi skal have styr på rød tråd.
+
+
+**# Referat af vejledermøde 10/12-2019**
+
 Vi har gennemgået GUI, til vores spil, samt underliggende kode. Henrik nævner at der er for mange "if statements", til hans smag. Vi nævner at der er stavefejl, og at selve teksten i selve spillets GUI (Quiz spørgsmål, grammatiske fejl, stavefejl), skal rettes til.
 
 Henrik nævner at "text area" er for stort, han foreslår at det måske kunne være omvendt? 
