@@ -1,4 +1,4 @@
-**# Referat af vejledermøde 10/12-2019**
+**# Referat af vejledermøde 17/12-2019**
 
 Der gentages for meget omkring analyse. Prøv at se om nogle ting i analyse afsnit kan rykkes i indledning. Vi skal rykke selve "valg af delmål", i procesrapport. Related work, skal rykkes i related work. "Der bidrages ikke med yderligere analyse af disse problemer, men vi bidrager med yderligere analyse, til at forsøge, at løse problemformulering.
 
